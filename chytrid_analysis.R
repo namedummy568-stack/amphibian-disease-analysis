@@ -1,0 +1,1 @@
+library(dplyr); # Load data; data <- read.csv('data/chytrid_data.csv'); # Clean data; data_clean <- na.omit(data); # Run analysis; model <- glm(Bd_Positive ~ Temperature + Humidity, data=data_clean, family=binomial); summary(model);
